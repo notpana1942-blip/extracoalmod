@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All rights reserved"
+
+[[mods]]
+modId="extracoalplus"
+version="1.0.0"
+displayName="Extra Coal Plus"
+description='''
+A mod that adds new types of coal to Minecraft.
+Starting with Copper Coal!
+'''
+authors="YourName"
+credits="Thanks to the NeoForge team"
+
+[[dependencies.extracoalplus]]
+modId="neoforge"
+mandatory=true
+versionRange="[21.11.30-beta,)"
+ordering="NONE"
+side="BOTH"
